@@ -1,608 +1,709 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nova Mebel — Мебель на заказ в Костанае</title>
-  <meta
-    name="description"
-    content="Nova Mebel Костанай — стильная корпусная мебель на заказ: кухни, прихожие, гостиные, мебель для ванной и коммерческих пространств."
-  />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA MEBEL · Костанай — Корпусная мебель и кухни на заказ</title>
+  <meta name="description" content="NOVA MEBEL в Костанае — изготовление кухонь, прихожих, ТВ-зон, мебели для ванных и коммерческих интерьеров на заказ. Собственное производство и 3D-проект.">
+  <meta name="theme-color" content="#ECE7E0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%234A4845'/%3E%3Ctext x='32' y='40' font-family='sans-serif' font-size='24' font-weight='400' fill='%23F4F0EA' text-anchor='middle' letter-spacing='1'%3ENM%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Шапка сайта с фоновым изображением -->
-  <header class="hero-header" id="top">
-    <div class="hero-bg" aria-hidden="true">
-      <img
-        src="assets/images/living-vitrine.jpg"
-        alt=""
-        class="hero-bg-img"
-      />
-      <div class="hero-overlay"></div>
-    </div>
+  <!-- Subtle architectural plaster grain texture -->
+  <div class="grain-overlay" aria-hidden="true"></div>
 
-    <nav class="navbar" aria-label="Основная навигация">
-      <div class="container navbar-inner">
-        <a href="#top" class="brand" aria-label="Nova Mebel Костанай">
-          <img
-            src="assets/images/logo-nm.jpg"
-            alt="Логотип Nova Mebel"
-            class="brand-logo"
-          />
-          <div class="brand-text">
-            <span class="brand-name">NOVA MEBEL</span>
-            <span class="brand-city">Костанай</span>
-          </div>
-        </a>
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="NOVA MEBEL — На главную">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="28" cy="28" r="28" fill="#4C4A47"/>
+            <text x="28" y="31.5" text-anchor="middle" fill="#F5F2ED" font-family="Manrope, sans-serif" font-weight="300" font-size="18.5" letter-spacing="0.5">NM</text>
+            <text x="28" y="40.5" text-anchor="middle" fill="#D8D2C9" font-family="Manrope, sans-serif" font-weight="500" font-size="4.4" letter-spacing="1.4">NOVA MEBEL</text>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">NOVA MEBEL</span>
+          <span class="brand-city">Костанай · на заказ</span>
+        </span>
+      </a>
 
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="nav-menu"
-          aria-label="Открыть меню"
-        >
-          <span></span>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#projects" class="nav-link">Проекты</a>
+        <a href="#directions" class="nav-link">Направления</a>
+        <a href="#process" class="nav-link">Процесс</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+77051261258" class="header-phone">+7 (705) 126-12-58</a>
+        <button type="button" class="btn btn-dark btn-sm open-modal-btn" data-project="Бесплатный замер">
+          <span>Заказать замер</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
-
-        <div class="nav-menu" id="nav-menu">
-          <ul class="nav-links">
-            <li><a href="#directions">Направления</a></li>
-            <li><a href="#portfolio">Проекты</a></li>
-            <li><a href="#about">О нас</a></li>
-            <li><a href="#process">Этапы</a></li>
-            <li><a href="#contact">Контакты</a></li>
-          </ul>
-          <a href="#contact" class="btn btn-light nav-cta">Заказать замер</a>
-        </div>
       </div>
-    </nav>
-
-    <div class="container hero-content">
-      <div class="hero-main">
-        <div class="hero-eyebrow">
-          <span class="dot"></span>
-          Костанай • Мебель на заказ • Кухни
-        </div>
-        <h1 class="hero-title">
-          Эстетика пространства,
-          <span>созданная под ваш интерьер</span>
-        </h1>
-        <p class="hero-subtitle">
-          Проектируем и изготавливаем современную корпусную мебель в Костанае:
-          кухни, встроенные шкафы, прихожие, тумбы для ванной и дизайнерские
-          решения для бизнеса.
-        </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-accent">Рассчитать проект</a>
-          <a href="#portfolio" class="btn btn-glass">Смотреть работы</a>
-        </div>
-
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <strong>100%</strong>
-            <span>индивидуальные размеры</span>
-          </div>
-          <div class="metric-divider" aria-hidden="true"></div>
-          <div class="metric-item">
-            <strong>Под ключ</strong>
-            <span>замер, 3D-проект и монтаж</span>
-          </div>
-          <div class="metric-divider" aria-hidden="true"></div>
-          <div class="metric-item">
-            <strong>@nova_mebel_kostanay</strong>
-            <span>реализованные объекты</span>
-          </div>
-        </div>
-      </div>
-
-      <aside class="hero-card" aria-label="Избранный проект">
-        <div class="hero-card-media">
-          <img
-            src="assets/images/boutique-reception.jpg"
-            alt="Дизайнерская стойка ресепшн от Nova Mebel"
-          />
-          <span class="hero-card-tag">Дом &amp; Бизнес</span>
-        </div>
-        <div class="hero-card-body">
-          <p class="hero-card-label">Акцент на деталях</p>
-          <p class="hero-card-title">
-            Рифлёные фасады, латунь, натуральные текстуры и точная геометрия
-          </p>
-        </div>
-      </aside>
     </div>
-
-    <a href="#directions" class="scroll-cue" aria-label="Перейти к разделам">
-      <span>Листайте вниз</span>
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-        <path d="M8 3V13M8 13L3.5 8.5M8 13L12.5 8.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
   </header>
 
-  <main>
-    <!-- Направления -->
-    <section class="section directions" id="directions">
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav class="mobile-nav">
+        <a href="#projects" class="mobile-nav-link">Примеры работ</a>
+        <a href="#directions" class="mobile-nav-link">Направления мебели</a>
+        <a href="#process" class="mobile-nav-link">Как мы работаем</a>
+        <a href="#contacts" class="mobile-nav-link">Контакты в Костанае</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="tel:+77051261258" class="mobile-contact-link">+7 (705) 126-12-58</a>
+        <p class="mobile-address">г. Костанай, ул. Победы, 49А</p>
+        <div class="mobile-socials">
+          <a href="https://wa.me/77051261258?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B2%20NOVA%20MEBEL." target="_blank" rel="noopener" class="btn btn-dark btn-full">Написать в WhatsApp</a>
+          <a href="https://instagram.com/nova_mebel_kostanay" target="_blank" rel="noopener" class="btn btn-outline btn-full">Instagram @nova_mebel_kostanay</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Костанай · Собственное производство</span>
+          </div>
+
+          <h1 class="hero-title">
+            Корпусная мебель, созданная
+            <span class="serif-accent">под вашу архитектуру</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Проектируем и изготавливаем кухни, прихожие, ТВ-зоны, мебель для ванных и бутики в Костанае. Чистая геометрия, премиальные фасады и выверенная посадка до миллиметра.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-dark btn-lg open-modal-btn" data-project="Замер со скидкой 20%">
+              <span>Получить скидку 20%</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <a href="#projects" class="btn btn-outline btn-lg">
+              <span>Примеры работ</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <span class="trust-val">3D</span>
+              <span class="trust-label">проект и замер<br>в Костанае</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-val">14–25</span>
+              <span class="trust-label">дней срок<br>изготовления</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-val">2 года</span>
+              <span class="trust-label">гарантии на<br>мебель и сборку</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="hero-frame">
+            <img src="assets/images/hero-kitchen.jpg" alt="Современная кухня на заказ в светлых тёплых тонах от NOVA MEBEL Костанай" class="hero-img" loading="eager">
+            <div class="hero-frame-gradient" aria-hidden="true"></div>
+
+            <!-- Floating Studio Card (sits cleanly below image on mobile) -->
+            <div class="hero-floating-card">
+              <div class="floating-card-top">
+                <a href="https://instagram.com/nova_mebel_kostanay" target="_blank" rel="noopener" class="floating-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.7"/>
+                    <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.7"/>
+                    <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+                  </svg>
+                  @nova_mebel_kostanay
+                </a>
+                <span class="verified-icon" title="Подтверждённый аккаунт" aria-label="Подтверждённый аккаунт">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" fill="#9C7A52"/>
+                    <path d="M8 12.2L10.7 15L16.2 9.5" stroke="#F4F0EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+              <p class="floating-card-text">Индивидуальные проекты без шаблонов — от идеи до чистого монтажа</p>
+            </div>
+          </div>
+
+          <!-- Mini real-work peek chip on desktop -->
+          <a href="#projects" class="hero-peek-card" aria-label="Перейти к реализованным проектам">
+            <img src="assets/images/project-hallway-wood.jpg" alt="Прихожая NOVA MEBEL с рейками" class="peek-thumb">
+            <div class="peek-info">
+              <span class="peek-kicker">Реализовано в Костанае</span>
+              <span class="peek-title">6 свежих объектов</span>
+            </div>
+            <span class="peek-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Architectural Brand Specs Bar -->
       <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">Направления</span>
-            <h2 class="section-title">Мебель для жизни и бизнеса</h2>
+        <div class="specs-bar reveal">
+          <div class="spec-chip">
+            <span class="spec-num">01</span>
+            <span>Индивидуальный 3D-проект</span>
+          </div>
+          <div class="spec-chip">
+            <span class="spec-num">02</span>
+            <span>Надёжная фурнитура с доводчиками</span>
+          </div>
+          <div class="spec-chip">
+            <span class="spec-num">03</span>
+            <span>Свой цех: ул. Фабричная, 11/1</span>
+          </div>
+          <div class="spec-chip">
+            <span class="spec-num">04</span>
+            <span>Салон: ул. Победы, 49А</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION (6 Real Cropped Nova Mebel Projects) -->
+    <section class="section portfolio-section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-kicker">Портфолио · Костанай</span>
+            <h2 class="section-title">Примеры <span class="serif-accent">работ</span></h2>
           </div>
           <p class="section-desc">
-            Создаём функциональные решения в единой стилистике — от компактных
-            прихожих до масштабных коммерческих пространств.
+            Живые фотографии наших объектов — без рендеров. Нажмите на любую работу, чтобы посмотреть детали и запросить расчёт со скидкой 20%.
           </p>
         </div>
 
-        <div class="directions-grid">
-          <article class="direction-card">
-            <div class="direction-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-                <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M3 10H21M9 10V20M15 4V10" stroke="currentColor" stroke-width="1.5"/>
-              </svg>
-            </div>
-            <h3>Кухни на заказ</h3>
-            <p>
-              Эргономичные гарнитуры до потолка со скрытыми ручками, доводчиками
-              и продуманным хранением.
-            </p>
-            <a href="#contact" class="card-link" data-prefill="Кухня на заказ">Обсудить кухню →</a>
-          </article>
-
-          <article class="direction-card">
-            <div class="direction-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-                <rect x="4" y="3" width="16" height="18" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M12 3V21M9.5 11V13M14.5 11V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>Прихожие и шкафы</h3>
-            <p>
-              Встроенные системы с мягкими банкетками, деревянными рейками,
-              антресолями и зеркальными консолями.
-            </p>
-            <a href="#contact" class="card-link" data-prefill="Шкаф / Прихожая">Рассчитать шкаф →</a>
-          </article>
-
-          <article class="direction-card">
-            <div class="direction-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-                <path d="M4 15H20V19H4V15Z" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M6 15V6H18V15M9 19V21M15 19V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>Гостиные и ванные</h3>
-            <p>
-              ТВ-зоны со стеклянными витринами в профиле, рифлёные фасады и
-              влагостойкие подвесные тумбы.
-            </p>
-            <a href="#contact" class="card-link" data-prefill="Гостиная / Ванная">Подобрать решение →</a>
-          </article>
-
-          <article class="direction-card">
-            <div class="direction-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-                <path d="M3 10L12 4L21 10V20H3V10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                <path d="M9 20V14H15V20" stroke="currentColor" stroke-width="1.5"/>
-              </svg>
-            </div>
-            <h3>Коммерческие проекты</h3>
-            <p>
-              Стойки ресепшн, подиумы, выставочные столы и торговое оборудование
-              для бутиков, салонов и шоурумов.
-            </p>
-            <a href="#contact" class="card-link" data-prefill="Коммерческий объект">Запросить смету →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Портфолио -->
-    <section class="section portfolio" id="portfolio">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">Портфолио</span>
-            <h2 class="section-title">Реализованные проекты в Костанае</h2>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Фильтр проектов">
-            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">
-              Все работы
-            </button>
-            <button class="filter-btn" type="button" data-filter="home" role="tab" aria-selected="false">
-              Для дома
-            </button>
-            <button class="filter-btn" type="button" data-filter="hallway" role="tab" aria-selected="false">
-              Прихожие
-            </button>
-            <button class="filter-btn" type="button" data-filter="commercial" role="tab" aria-selected="false">
-              Бизнес и бутики
-            </button>
-          </div>
-        </div>
-
-        <div class="portfolio-grid" id="portfolio-grid">
-          <article
-            class="project-card"
-            data-category="home"
-            data-title="Гостиная с витринами и ТВ-зоной"
-            data-tag="Гостиная"
-            data-details="Встроенная композиция от пола до потолка: рифлёные фасады нижних модулей, высокие витрины с тонированным стеклом в золотистом профиле и интегрированная подсветка."
-            data-image="assets/images/living-vitrine.jpg"
-          >
-            <div class="project-media">
-              <img
-                src="assets/images/living-vitrine.jpg"
-                alt="Гостиная с ТВ-тумбой и высокими витринами от Nova Mebel"
-                loading="lazy"
-              />
-              <span class="project-badge">Гостиная</span>
-            </div>
-            <div class="project-info">
-              <h3>Гостиная с витринами и ТВ-зоной</h3>
-              <p>Рифлёные фасады, тонированное стекло и латунный профиль</p>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            data-category="hallway"
-            data-title="Прихожая с деревянными рейками"
-            data-tag="Прихожая"
-            data-details="Комплексное оформление входной зоны: декоративные рейки тёплого древесного оттенка, мягкая подвесная банкетка с выдвижными ящиками и шкаф до потолка с акцентными ручками."
-            data-image="assets/images/hallway-slats.jpg"
-          >
-            <div class="project-media">
-              <img
-                src="assets/images/hallway-slats.jpg"
-                alt="Прихожая с деревянными рейками и белым шкафом Nova Mebel"
-                loading="lazy"
-              />
-              <span class="project-badge">Прихожая</span>
-            </div>
-            <div class="project-info">
-              <h3>Прихожая с деревянными рейками</h3>
-              <p>Мягкая банкетка, антресоли и встроенный шкаф под потолок</p>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            data-category="home"
-            data-title="Подвесная тумба в ванную комнату"
-            data-tag="Ванная комната"
-            data-details="Двухъярусная подвесная конструкция со столешницей под раковину: верхние гладкие глянцевые ящики и нижний ярус с вертикальной фрезеровкой и скрытой нишей."
-            data-image="assets/images/bathroom-vanity.jpg"
-          >
-            <div class="project-media">
-              <img
-                src="assets/images/bathroom-vanity.jpg"
-                alt="Белая подвесная тумба для ванной с рифлёными фасадами"
-                loading="lazy"
-              />
-              <span class="project-badge">Ванная</span>
-            </div>
-            <div class="project-info">
-              <h3>Подвесная тумба для ванной</h3>
-              <p>Сочетание гладких фасадов и вертикальной фрезеровки</p>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            data-category="hallway"
-            data-title="Прихожая в серо-голубом оттенке"
-            data-tag="Прихожая"
-            data-details="Симметричная прихожая в матовом серо-голубом исполнении: вместительный шкаф с фрезерованной рамкой и чёрными ручками, зона переобувания и подвесная консоль у зеркала."
-            data-image="assets/images/entryway-blue.jpg"
-          >
-            <div class="project-media">
-              <img
-                src="assets/images/entryway-blue.jpg"
-                alt="Прихожая с серо-голубым шкафом и консолью с зеркалом"
-                loading="lazy"
-              />
-              <span class="project-badge">Прихожая</span>
-            </div>
-            <div class="project-info">
-              <h3>Прихожая в серо-голубом цвете</h3>
-              <p>Распашной шкаф, подвесная консоль и ростовое зеркало</p>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            data-category="commercial"
-            data-title="Стойка ресепшн для бутика"
-            data-tag="Коммерция"
-            data-details="Дизайнерская стойка ресепшн с рельефной каменной фактурой, накладной деревянной столешницей и тёплой архитектурной подсветкой полки для кассовой зоны."
-            data-image="assets/images/boutique-reception.jpg"
-          >
-            <div class="project-media">
-              <img
-                src="assets/images/boutique-reception.jpg"
-                alt="Дизайнерская стойка ресепшн с подсветкой для бутика"
-                loading="lazy"
-              />
-              <span class="project-badge">Бутик</span>
-            </div>
-            <div class="project-info">
-              <h3>Дизайнерская стойка ресепшн</h3>
-              <p>Фактурный фасад под камень, дерево и тёплая LED-подсветка</p>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            data-category="commercial"
-            data-title="Подиумы и столы для шоурума"
-            data-tag="Коммерция"
-            data-details="Комплект круглых подиумов и приставных столиков для выкладки товара в бутике: белые цилиндрические основания, столешницы под светлый дуб и металлический каркас."
-            data-image="assets/images/boutique-podiums.jpg"
-          >
-            <div class="project-media">
-              <img
-                src="assets/images/boutique-podiums.jpg"
-                alt="Круглые подиумы и столы для бутика от Nova Mebel"
-                loading="lazy"
-              />
-              <span class="project-badge">Шоурум</span>
-            </div>
-            <div class="project-info">
-              <h3>Подиумы и столы для шоурума</h3>
-              <p>Цилиндрические модули, светлый дуб и белый металлокаркас</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- О мастерской -->
-    <section class="section about" id="about">
-      <div class="container about-grid">
-        <div class="about-visual">
-          <div class="about-photo-frame">
-            <img
-              src="assets/images/hallway-slats.jpg"
-              alt="Реализованная прихожая с логотипом Nova Mebel"
-              loading="lazy"
-            />
-          </div>
-          <div class="about-brand-pill">
-            <img src="assets/images/logo-nm.jpg" alt="NM Nova Mebel" />
-            <div>
-              <strong>Nova Mebel</strong>
-              <span>Костанай</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-content">
-          <span class="section-kicker">О компании</span>
-          <h2 class="section-title">
-            Делаем мебель, которая выглядит цельно и служит годами
-          </h2>
-          <p class="about-lead">
-            Каждое пространство уникально, поэтому мы не подгоняем готовые
-            модули — мы проектируем мебель точно под архитектуру вашей
-            квартиры, дома или бутика.
-          </p>
-
-          <div class="features-list">
-            <div class="feature-item">
-              <span class="feature-num">01</span>
-              <div>
-                <h3>Точные замеры и 3D-визуализация</h3>
-                <p>Учитываем розетки, коммуникации, плинтусы и уровень стен до миллиметра.</p>
-              </div>
-            </div>
-            <div class="feature-item">
-              <span class="feature-num">02</span>
-              <div>
-                <h3>Трендовые фактуры и материалы</h3>
-                <p>Рифлёный МДФ, матовая эмаль, шпон, древесные декоры и стеклянные витрины в металле.</p>
-              </div>
-            </div>
-            <div class="feature-item">
-              <span class="feature-num">03</span>
-              <div>
-                <h3>Аккуратный монтаж без зазоров</h3>
-                <p>Продуманные примыкания к стенам и потолку, настройка всей фурнитуры на объекте.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Этапы работы -->
-    <section class="section process" id="process">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">Как мы работаем</span>
-            <h2 class="section-title">От идеи до готового интерьера</h2>
-          </div>
-          <p class="section-desc">
-            Прозрачный процесс работы — вы заранее знаете внешний вид,
-            материалы и точную стоимость проекта.
-          </p>
-        </div>
-
-        <div class="process-grid">
-          <article class="process-step">
-            <span class="step-index">01</span>
-            <h3>Консультация и замер</h3>
-            <p>Обсуждаем задачи, стиль и бюджет, выезжаем на замер помещения в Костанае.</p>
-          </article>
-          <article class="process-step">
-            <span class="step-index">02</span>
-            <h3>Проект и материалы</h3>
-            <p>Готовим 3D-макет, подбираем цвета, текстуры фасадов и надёжную фурнитуру.</p>
-          </article>
-          <article class="process-step">
-            <span class="step-index">03</span>
-            <h3>Изготовление</h3>
-            <p>Запускаем заказ в производство с контролем качества каждого элемента и кромки.</p>
-          </article>
-          <article class="process-step">
-            <span class="step-index">04</span>
-            <h3>Доставка и установка</h3>
-            <p>Бережно доставляем, собираем мебель и регулируем фасады на месте.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Контакты и форма заявки -->
-    <section class="section contact" id="contact">
-      <div class="container contact-wrap">
-        <div class="contact-info">
-          <span class="section-kicker">Связь с нами</span>
-          <h2 class="section-title">Рассчитайте стоимость вашей мебели</h2>
-          <p class="contact-lead">
-            Оставьте заявку — опишите, какое помещение нужно обустроить, и мы
-            подскажем оптимальные материалы и формат проекта.
-          </p>
-
-          <div class="contact-cards">
-            <div class="contact-box">
-              <span class="contact-box-label">Город</span>
-              <strong>г. Костанай</strong>
-              <span>Выезд на замер по городу и области</span>
-            </div>
-            <div class="contact-box">
-              <span class="contact-box-label">Instagram</span>
-              <a
-                href="https://www.instagram.com/nova_mebel_kostanay/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-ig-link"
-              >
-                @nova_mebel_kostanay ↗
-              </a>
-              <span>Свежие обзоры и готовые работы</span>
-            </div>
-          </div>
-        </div>
-
-        <form class="contact-form" id="order-form" novalidate>
-          <h3>Заявка на консультацию</h3>
-
-          <div class="form-group">
-            <label for="furniture-type">Что планируете заказать?</label>
-            <select id="furniture-type" name="type">
-              <option value="Кухня на заказ">Кухня на заказ</option>
-              <option value="Шкаф / Прихожая">Шкаф / Прихожая</option>
-              <option value="Гостиная / Ванная">Гостиная / Мебель в ванную</option>
-              <option value="Коммерческий объект">Мебель для бизнеса / бутика</option>
-              <option value="Комплексная меблировка">Комплексная меблировка квартиры</option>
-            </select>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="client-name">Ваше имя</label>
-              <input
-                type="text"
-                id="client-name"
-                name="name"
-                placeholder="Например, Алия"
-                required
-              />
-            </div>
-            <div class="form-group">
-              <label for="client-phone">Телефон / WhatsApp</label>
-              <input
-                type="tel"
-                id="client-phone"
-                name="phone"
-                placeholder="+7 (___) ___-__-__"
-                required
-              />
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="client-comment">Пожелания или размеры (необязательно)</label>
-            <textarea
-              id="client-comment"
-              name="comment"
-              rows="3"
-              placeholder="Опишите идею, желаемый стиль или приложите ориентировочные размеры"
-            ></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-accent btn-full">
-            Отправить заявку
+        <!-- Category Filter Bar (Horizontal scroll on mobile) -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Фильтр проектов по категориям">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+            Примеры работ <span class="filter-count">6</span>
           </button>
+          <button type="button" class="filter-btn" data-filter="hallway" role="tab" aria-selected="false">
+            Прихожие <span class="filter-count">2</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="living" role="tab" aria-selected="false">
+            Гостиные <span class="filter-count">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="bathroom" role="tab" aria-selected="false">
+            Ванные <span class="filter-count">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="commercial" role="tab" aria-selected="false">
+            Коммерция <span class="filter-count">2</span>
+          </button>
+        </div>
 
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <!-- Architectural Gallery Grid (Sharp-corner photography) -->
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Card 1: Hallway Wood Slats -->
+          <article class="project-card reveal" data-category="hallway" data-index="0" tabindex="0" role="button" aria-label="Открыть проект: Прихожая с дубовыми рейками и мягкой банкеткой">
+            <div class="project-media">
+              <img src="assets/images/project-hallway-wood.jpg" alt="Прихожая NOVA MEBEL с деревянными рейками, белым матовым шкафом и мягкой банкеткой" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Прихожая</span>
+                <span class="project-zoom" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 3H21V9M9 21H3V15M21 3L14 10M3 21L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-meta-top">
+                <h3 class="project-title">Прихожая с рейками и мягкой зоной</h3>
+                <span class="project-year">Костанай</span>
+              </div>
+              <p class="project-specs">Матовый МДФ · Декоративные рейки под натуральное дерево · Чёрная профильная фурнитура</p>
+            </div>
+          </article>
+
+          <!-- Card 2: Living Room TV Zone -->
+          <article class="project-card reveal" data-category="living" data-index="1" tabindex="0" role="button" aria-label="Открыть проект: ТВ-зона с витринами в латунном профиле">
+            <div class="project-media">
+              <img src="assets/images/project-living-tv.jpg" alt="ТВ-зона NOVA MEBEL с рифлёными фасадами и стеклянными витринами в золотом профиле" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Гостиная</span>
+                <span class="project-zoom" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 3H21V9M9 21H3V15M21 3L14 10M3 21L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-meta-top">
+                <h3 class="project-title">ТВ-зона с витринами в латуни</h3>
+                <span class="project-year">Костанай</span>
+              </div>
+              <p class="project-specs">Рифлёные фасады в эмали · Тонированное стекло бронза · Алюминиевый профиль золото</p>
+            </div>
+          </article>
+
+          <!-- Card 3: Commercial Reception LIDDI -->
+          <article class="project-card reveal" data-category="commercial" data-index="2" tabindex="0" role="button" aria-label="Открыть проект: Дизайнерский ресепшн для бутика LIDDI">
+            <div class="project-media">
+              <img src="assets/images/project-boutique-reception.jpg" alt="Стойка ресепшн NOVA MEBEL с фактурой скалы и тёплой LED-подсветкой для бутика LIDDI" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Коммерция</span>
+                <span class="project-zoom" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 3H21V9M9 21H3V15M21 3L14 10M3 21L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-meta-top">
+                <h3 class="project-title">Ресепшн для бутика LIDDI</h3>
+                <span class="project-year">Коммерция</span>
+              </div>
+              <p class="project-specs">Фактурный декоративный камень · Парящая полка для сумок · Скрытая LED-подсветка</p>
+            </div>
+          </article>
+
+          <!-- Card 4: Bathroom Fluted Vanity -->
+          <article class="project-card reveal" data-category="bathroom" data-index="3" tabindex="0" role="button" aria-label="Открыть проект: Подвесная тумба в ванную с 3D-фрезеровкой">
+            <div class="project-media">
+              <img src="assets/images/project-bathroom-fluted.jpg" alt="Подвесная тумба в ванную комнату с рифлёными белыми фасадами и золотым профилем" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Ванная</span>
+                <span class="project-zoom" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 3H21V9M9 21H3V15M21 3L14 10M3 21L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-meta-top">
+                <h3 class="project-title">Подвесная тумба с 3D-фрезеровкой</h3>
+                <span class="project-year">Костанай</span>
+              </div>
+              <p class="project-specs">Влагостойкий МДФ эмаль · Вертикальная фрезеровка · Интегрированный профиль латунь</p>
+            </div>
+          </article>
+
+          <!-- Card 5: Sage Blue Hallway -->
+          <article class="project-card reveal" data-category="hallway" data-index="4" tabindex="0" role="button" aria-label="Открыть проект: Прихожая в оттенке серо-голубого шалфея">
+            <div class="project-media">
+              <img src="assets/images/project-hallway-sage.jpg" alt="Встроенный шкаф в прихожую и парящая консоль с зеркалом в серо-голубом цвете" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Прихожая</span>
+                <span class="project-zoom" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 3H21V9M9 21H3V15M21 3L14 10M3 21L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-meta-top">
+                <h3 class="project-title">Прихожая в оттенке дымчатый шалфей</h3>
+                <span class="project-year">Костанай</span>
+              </div>
+              <p class="project-specs">Фасады с тонкой рамкой · Парящая консоль с зеркалом в пол · Встроенная банкетка</p>
+            </div>
+          </article>
+
+          <!-- Card 6: Commercial Boutique Podiums -->
+          <article class="project-card reveal" data-category="commercial" data-index="5" tabindex="0" role="button" aria-label="Открыть проект: Островные подиумы и столики для шоурума">
+            <div class="project-media">
+              <img src="assets/images/project-boutique-tables.jpg" alt="Круглый белый подиум NOVA MEBEL и металлические столики со столешницей под светлый дуб" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Коммерция</span>
+                <span class="project-zoom" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 3H21V9M9 21H3V15M21 3L14 10M3 21L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-meta-top">
+                <h3 class="project-title">Островные подиумы для шоурума</h3>
+                <span class="project-year">Коммерция</span>
+              </div>
+              <p class="project-specs">Радиусный подиум в белом мате · Порошковая окраска каркаса · Столешницы светлый дуб</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="portfolio-footer reveal">
+          <p class="portfolio-ig-note">Больше свежих видеообзоров и процессов монтажа — в нашем Instagram</p>
+          <a href="https://instagram.com/nova_mebel_kostanay" target="_blank" rel="noopener" class="btn btn-outline">
+            <span>Перейти в @nova_mebel_kostanay</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE DIRECTIONS / CAPABILITIES SHOWCASE -->
+    <section class="section directions-section" id="directions">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-kicker">Направления</span>
+            <h2 class="section-title">Что мы <span class="serif-accent">создаём</span></h2>
+          </div>
+          <p class="section-desc">
+            Комплектуем квартиры, дома и коммерческие помещения под ключ — в едином стиле, цвете и фурнитуре.
+          </p>
+        </div>
+
+        <div class="directions-layout reveal">
+          <div class="directions-list" role="tablist" aria-label="Направления производства">
+            <button type="button" class="direction-item is-active" data-dir="kitchen" role="tab" aria-selected="true">
+              <span class="dir-num">01</span>
+              <div class="dir-body">
+                <h3 class="dir-title">Кухни на заказ</h3>
+                <p class="dir-brief">Прямые, угловые, с островом и пеналами в потолок. Скрытая подсветка, каменные столешницы, плавная доводка фасадов.</p>
+              </div>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button type="button" class="direction-item" data-dir="hallway" role="tab" aria-selected="false">
+              <span class="dir-num">02</span>
+              <div class="dir-body">
+                <h3 class="dir-title">Прихожие и шкафы</h3>
+                <p class="dir-brief">Встроенные шкафы до потолка без зазоров, декоративные рейки, мягкие банкетки и парящие консоли с зеркалами.</p>
+              </div>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button type="button" class="direction-item" data-dir="living" role="tab" aria-selected="false">
+              <span class="dir-num">03</span>
+              <div class="dir-body">
+                <h3 class="dir-title">ТВ-зоны и гостиные</h3>
+                <p class="dir-brief">Рифлёные фасады, витрины из тонированного стекла в алюминиевом профиле, скрытые кабель-каналы и стеновые панели.</p>
+              </div>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button type="button" class="direction-item" data-dir="bathroom" role="tab" aria-selected="false">
+              <span class="dir-num">04</span>
+              <div class="dir-body">
+                <h3 class="dir-title">Мебель для ванных</h3>
+                <p class="dir-brief">Влагостойкий МДФ в многослойной эмали, подвесные тумбы, шкафы над инсталляцией и пеналы под стиральную технику.</p>
+              </div>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button type="button" class="direction-item" data-dir="commercial" role="tab" aria-selected="false">
+              <span class="dir-num">05</span>
+              <div class="dir-body">
+                <h3 class="dir-title">Бутики, офисы и ресепшн</h3>
+                <p class="dir-brief">Стойки ресепшн, радиусные подиумы, стеллажи и торговое оборудование с фирменной подачей вашего бренда.</p>
+              </div>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="direction-preview">
+            <div class="direction-preview-frame">
+              <img src="assets/images/hero-kitchen.jpg" alt="Кухни на заказ NOVA MEBEL" id="directionImage" class="direction-img">
+              <div class="direction-preview-card">
+                <div class="direction-preview-meta">
+                  <span class="dp-label" id="directionMaterial">МДФ эмаль / Камень / LED</span>
+                </div>
+                <button type="button" class="btn btn-light btn-sm open-modal-btn" id="directionCta" data-project="Кухня на заказ">
+                  Обсудить проект →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK ARCHITECTURAL CONTRAST SECTION: PROCESS & STANDARDS -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="process-shell reveal">
+          <div class="section-head section-head--process">
+            <div class="section-head-left">
+              <span class="section-kicker section-kicker--light">Как мы работаем</span>
+              <h2 class="section-title section-title--light">Чёткий путь от <span class="serif-accent">идеи до монтажа</span></h2>
+            </div>
+            <p class="section-desc section-desc--light">
+              Фиксируем цену и сроки в договоре. Берём на себя точный замер, электрику для подсветки, доставку и аккуратную сборку.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <div class="process-step">
+              <div class="step-header">
+                <span class="step-num">01</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Лазерный замер и образцы</h3>
+              <p class="step-text">Приезжаем на объект в Костанае с каталогами фасадов, эмали и столешниц. Учитываем розетки, трубы и геометрию стен.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-header">
+                <span class="step-num">02</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">3D-проект и прозрачная смета</h3>
+              <p class="step-text">Продумываем эргономику каждого ящика, показываем 3D-макет и фиксируем окончательную стоимость без скрытых доплат.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-header">
+                <span class="step-num">03</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Собственное производство</h3>
+              <p class="step-text">Изготавливаем мебель в нашем цехе на точном оборудовании. Контролируем геометрию фрезеровки, кромку и стыки.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-header">
+                <span class="step-num">04</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Доставка и чистый монтаж</h3>
+              <p class="step-text">Аккуратно доставляем, собираем, регулируем все фасады, подключаем LED-подсветку и убираем за собой упаковку.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS & DIGITAL BUSINESS CARD SECTION -->
+    <section class="section contacts-section" id="contacts">
+      <div class="container">
+        <div class="contacts-grid">
+          <!-- Left: Digital Business Card -->
+          <div class="contact-card reveal">
+            <div class="contact-card-head">
+              <div class="brand-emblem brand-emblem--lg" aria-hidden="true">
+                <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="28" cy="28" r="28" fill="#4C4A47"/>
+                  <text x="28" y="31.5" text-anchor="middle" fill="#F5F2ED" font-family="Manrope, sans-serif" font-weight="300" font-size="18.5" letter-spacing="0.5">NM</text>
+                  <text x="28" y="40.5" text-anchor="middle" fill="#D8D2C9" font-family="Manrope, sans-serif" font-weight="500" font-size="4.4" letter-spacing="1.4">NOVA MEBEL</text>
+                </svg>
+              </div>
+              <div>
+                <span class="section-kicker">Контакты · Костанай</span>
+                <h2 class="contact-heading">Всегда на связи</h2>
+              </div>
+            </div>
+
+            <div class="contact-items">
+              <div class="contact-row">
+                <span class="contact-label">Телефон и WhatsApp</span>
+                <div class="contact-val-wrap">
+                  <a href="tel:+77051261258" class="contact-val contact-val--phone">+7 (705) 126-12-58</a>
+                  <button type="button" class="copy-btn" data-copy="+77051261258" aria-label="Скопировать номер телефона">Копировать</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">Instagram</span>
+                <a href="https://instagram.com/nova_mebel_kostanay" target="_blank" rel="noopener" class="contact-val contact-val--link">
+                  @nova_mebel_kostanay
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">Салон и производство</span>
+                <p class="contact-val">г. Костанай, ул. Победы, 49А</p>
+                <p class="contact-sub">Производственный цех: ул. Фабричная, 11/1</p>
+              </div>
+            </div>
+
+            <div class="contact-quick-btns">
+              <a href="https://wa.me/77051261258?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." target="_blank" rel="noopener" class="btn btn-dark">
+                Написать в WhatsApp
+              </a>
+              <a href="https://2gis.kz/kostanay/search/Nova%20Mebel" target="_blank" rel="noopener" class="btn btn-outline">
+                Открыть в 2ГИС
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Consultation Form -->
+          <div class="form-card reveal reveal-delay-1">
+            <span class="section-kicker">Акция · Скидка 20%</span>
+            <h3 class="form-heading">Запишитесь на <span class="serif-accent">бесплатный замер</span></h3>
+            <p class="form-desc">Оставьте номер — перезвоним в рабочее время, закрепим за вами <strong>скидку 20%</strong> и рассчитаем точную смету.</p>
+
+            <form id="contactForm" class="lead-form" novalidate>
+              <div class="form-field">
+                <label for="leadName">Ваше имя</label>
+                <input type="text" id="leadName" name="name" placeholder="Например, Алина" required autocomplete="name">
+              </div>
+
+              <div class="form-field">
+                <label for="leadPhone">Телефон / WhatsApp</label>
+                <input type="tel" id="leadPhone" name="phone" placeholder="+7 (705) 000-00-00" required autocomplete="tel">
+              </div>
+
+              <div class="form-field">
+                <label for="leadType">Что нужно изготовить?</label>
+                <select id="leadType" name="type">
+                  <option value="Кухня на заказ">Кухня на заказ</option>
+                  <option value="Прихожая или встроенный шкаф">Прихожая или встроенный шкаф</option>
+                  <option value="ТВ-зона / Гостиная">ТВ-зона / Гостиная</option>
+                  <option value="Мебель для ванной">Мебель для ванной</option>
+                  <option value="Коммерческая мебель / Ресепшн">Коммерческая мебель / Ресепшн</option>
+                  <option value="Комплексная меблировка квартиры">Комплексная меблировка квартиры</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="leadComment">Комментарий или размеры (необязательно)</label>
+                <textarea id="leadComment" name="comment" rows="3" placeholder="Например: угловая кухня 3.4 м в светлом мате, новостройка в Юбилейном"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-dark btn-lg btn-full">
+                <span>Отправить заявку</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <p class="form-privacy">После отправки вы также сможете сразу открыть диалог с нами в WhatsApp</p>
+            </form>
+
+            <!-- Success state -->
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <h4>Заявка готова!</h4>
+              <p id="formSuccessMsg">Спасибо! Чтобы получить ответ ещё быстрее, продублируйте заявку нам в WhatsApp одним нажатием.</p>
+              <div class="success-actions">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-dark btn-full" id="formWhatsappDirect">Открыть в WhatsApp →</a>
+                <button type="button" class="btn btn-outline btn-full" id="formResetBtn">Отправить ещё одну</button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/images/logo-nm.jpg" alt="Nova Mebel" class="footer-logo" />
-        <div>
-          <strong>NOVA MEBEL</strong>
-          <span>Мебель на заказ • Костанай</span>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-wordmark">NOVA MEBEL</div>
+          <p class="footer-tagline">Современная корпусная мебель на заказ в Костанае. Создаём пространства, в которые хочется возвращаться.</p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <span class="footer-col-title">Навигация</span>
+            <a href="#projects">Проекты</a>
+            <a href="#directions">Направления</a>
+            <a href="#process">Процесс работы</a>
+            <a href="#contacts">Контакты</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Связь</span>
+            <a href="tel:+77051261258">+7 (705) 126-12-58</a>
+            <a href="https://wa.me/77051261258" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://instagram.com/nova_mebel_kostanay" target="_blank" rel="noopener">@nova_mebel_kostanay</a>
+            <span>г. Костанай, ул. Победы, 49А</span>
+          </div>
         </div>
       </div>
 
-      <div class="footer-links">
-        <a href="#directions">Направления</a>
-        <a href="#portfolio">Проекты</a>
-        <a href="#about">О нас</a>
-        <a href="#contact">Замер</a>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> NOVA MEBEL Костанай. Все права защищены.</span>
+        <a href="#top" class="back-to-top">Наверх ↑</a>
       </div>
-
-      <a
-        href="https://www.instagram.com/nova_mebel_kostanay/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="footer-social"
-      >
-        Instagram: @nova_mebel_kostanay
-      </a>
     </div>
   </footer>
 
-  <!-- Модальное окно просмотра проекта -->
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
-    <div class="lightbox-backdrop" data-close-lightbox></div>
+  <!-- PROJECT LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
     <div class="lightbox-dialog">
-      <button class="lightbox-close" type="button" aria-label="Закрыть окно" data-close-lightbox>
-        ✕
-      </button>
+      <button type="button" class="modal-close" id="lbClose" aria-label="Закрыть просмотр">✕</button>
       <div class="lightbox-media">
-        <img id="lightbox-img" src="" alt="" />
+        <img src="assets/images/project-hallway-wood.jpg" alt="" id="lbImage">
+        <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Предыдущий проект">←</button>
+        <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Следующий проект">→</button>
       </div>
-      <div class="lightbox-body">
-        <span class="lightbox-tag" id="lightbox-tag"></span>
-        <h3 id="lightbox-title"></h3>
-        <p id="lightbox-desc"></p>
-        <a href="#contact" class="btn btn-accent" id="lightbox-cta">
-          Хочу похожий проект
-        </a>
+      <div class="lightbox-info">
+        <span class="section-kicker" id="lbCategory">Прихожая</span>
+        <h3 class="lb-title" id="lbTitle">Название проекта</h3>
+        <p class="lb-desc" id="lbDesc">Описание проекта</p>
+        <ul class="lb-specs" id="lbSpecs"></ul>
+        <div class="lb-actions">
+          <a href="#" target="_blank" rel="noopener" class="btn btn-dark btn-full" id="lbWhatsapp">Хочу такой же (−20%) в WhatsApp →</a>
+          <button type="button" class="btn btn-outline btn-full" id="lbRequestMeasure">Заказать расчёт на сайте</button>
+        </div>
       </div>
     </div>
   </div>
+
+  <!-- QUICK MEASUREMENT MODAL -->
+  <div class="modal-backdrop" id="measureModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mmTitle">
+    <div class="measure-dialog">
+      <button type="button" class="modal-close" id="mmClose" aria-label="Закрыть окно">✕</button>
+      <span class="section-kicker">NOVA MEBEL · Костанай</span>
+      <h3 class="mm-title" id="mmTitle">Заказать бесплатный замер</h3>
+      <p class="mm-desc" id="mmDesc">Укажите ваш номер — мы свяжемся с вами и согласуем удобное время приезда дизайнера с образцами.</p>
+
+      <form id="modalForm" class="lead-form" novalidate>
+        <input type="hidden" id="modalContext" value="Бесплатный замер">
+        <div class="form-field">
+          <label for="modalName">Ваше имя</label>
+          <input type="text" id="modalName" placeholder="Как к вам обращаться?" required>
+        </div>
+        <div class="form-field">
+          <label for="modalPhone">Телефон / WhatsApp</label>
+          <input type="tel" id="modalPhone" placeholder="+7 (705) 000-00-00" required>
+        </div>
+        <button type="submit" class="btn btn-dark btn-lg btn-full">Перейти в WhatsApp с заявкой →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP PILL -->
+  <a href="https://wa.me/77051261258?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8%20%D0%B2%20NOVA%20MEBEL." target="_blank" rel="noopener" class="floating-wa" aria-label="Написать в WhatsApp NOVA MEBEL">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.76.99 1-3.66-.24-.38a9.87 9.87 0 0 1-1.52-5.25c0-5.45 4.44-9.89 9.92-9.89 2.65 0 5.14 1.03 7.01 2.91a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z" fill="currentColor"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
